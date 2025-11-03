@@ -1,0 +1,48 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="CalcBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_gravity">fill_horizontal</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:background">@drawable/button_background_dark</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="CalcBtnSpecial" parent="CalcBtn">
+        <item name="android:backgroundTint">@color/elegant_dark_btn_special</item>
+        <item name="android:textColor">@color/elegant_dark_btn_operator</item>
+    </style>
+
+    <style name="CalcBtnOperator" parent="CalcBtn">
+        <item name="android:backgroundTint">@color/elegant_dark_btn_operator</item>
+        <item name="android:textColor">@color/elegant_dark_text_yellow</item>
+    </style>
+
+    <style name="CalcBtnNormal" parent="CalcBtn">
+        <item name="android:backgroundTint">@color/elegant_dark_btn_normal</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+    <style name="CalcBtnWide" parent="CalcBtn">
+        <item name="android:layout_columnSpan">2</item>
+        <item name="android:layout_width">0dp</item>
+    </style>
+
+    <style name="CalcBtnEqual" parent="CalcBtn">
+        <item name="android:backgroundTint">@color/elegant_dark_btn_equal</item>
+        <item name="android:layout_columnSpan">2</item>
+        <item name="android:layout_width">0dp</item>
+    </style>
+
+</resources>

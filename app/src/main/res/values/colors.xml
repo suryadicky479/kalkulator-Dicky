@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="nice_blue">#FF3700B3</color>
+    <color name="gradient_start">#2C3E50</color>
+    <color name="gradient_end">#4CA1AF</color>
+
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <!-- Elegant Dark Theme -->
+    <color name="elegant_dark_btn_special">#525F6A</color>
+    <color name="elegant_dark_btn_operator">#03A9F4</color>
+    <color name="elegant_dark_btn_equal">#4CAF50</color>
+    <color name="elegant_dark_btn_normal">#3D4A55</color>
+    <color name="elegant_dark_text_yellow">#FFEB3B</color>
+</resources>
